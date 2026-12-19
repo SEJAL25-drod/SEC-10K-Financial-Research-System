@@ -317,6 +317,32 @@ The generated retrieval artifacts are stored under `vector_index` by default.
 
 ---
 
+### Run the Research Agent
+
+After preparing the filing data, building the retrieval corpus, and configuring the Groq API key, launch the research agent from the project root:
+
+```powershell
+python -m scripts.run_agent
+```
+
+The agent runs through the command-line interface and processes research questions using the predefined LangGraph workflow.
+
+Example research questions:
+
+```text
+What was Apple's net income in FY2023?
+
+Compare the FY2023 net income of Apple, Microsoft, and Alphabet.
+
+How has Microsoft's R&D expenditure changed across the available fiscal years?
+
+What are the major risk factors discussed in Apple's 10-K filing?
+
+Compare the AI strategies discussed in Microsoft and Alphabet's 10-K filings.
+```
+
+The submitted questions are processed through the retrieval, context construction, answer generation, and validation stages. The resulting output depends on the available filing data and retrieved evidence.
+
 ## 10. Future Work
 
 Current development priorities include:
