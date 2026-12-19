@@ -46,7 +46,10 @@ These categories represent the intended research scope being tested. The system 
 
 ## 3. System Architecture
 
-The system is organized into two major workflows: offline filing preparation and online query processing.
+The system is organized into two connected workflows:
+
+1. **Offline filing preparation:** Transforms SEC filings into searchable representations.
+2. **Online query processing:** Retrieves relevant evidence and generates answers to financial research questions.
 
 ### A. Offline Filing Preparation
 
@@ -315,8 +318,6 @@ The generated retrieval artifacts are stored under `vector_index` by default.
 
 **Setup note:** SEC filing data and generated FAISS artifacts are not included in the public repository. A complete fresh setup requires these inputs to be prepared locally. The commands above describe the corpus-building workflow; they do not imply that all external data and artifacts are bundled with the repository.
 
----
-
 ### Run the Research Agent
 
 After preparing the filing data, building the retrieval corpus, and configuring the Groq API key, launch the research agent from the project root:
@@ -342,6 +343,8 @@ Compare the AI strategies discussed in Microsoft and Alphabet's 10-K filings.
 ```
 
 The submitted questions are processed through the retrieval, context construction, answer generation, and validation stages. The resulting output depends on the available filing data and retrieved evidence.
+
+---
 
 ## 10. Future Work
 
