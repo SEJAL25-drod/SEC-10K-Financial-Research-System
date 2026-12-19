@@ -1,0 +1,48 @@
+@'
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs
+*.log
+logs/
+
+# Generated SEC filing data
+sec_data/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+'@ | Set-Content -Encoding utf8 .gitignore
+
+# Local source archive
+agent.zip
+# Local source archive
+agent.zip
+
+# Large generated vector index artifacts
+vector_index/faiss_index.bin
+vector_index/embedding_metadata.json
+agent.zip
+
+# Local execution logs
+agent_runs/*.jsonl

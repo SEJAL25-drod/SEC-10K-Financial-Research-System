@@ -1,0 +1,34 @@
+
+# ==========================================
+# SEC 10-K FINANCIAL RESEARCH AGENT
+# ==========================================
+
+# Core data processing
+numpy
+pandas
+openpyxl
+
+# SEC filing ingestion and parsing
+edgartools
+beautifulsoup4
+lxml
+
+# Agent orchestration and validation
+langgraph
+pydantic
+
+# LLM provider
+groq
+python-dotenv
+
+# Embeddings and NLP
+sentence-transformers
+torch
+tiktoken
+
+# Retrieval and vector search
+faiss-cpu
+rank-bm25
+
+# Testing
+pytest

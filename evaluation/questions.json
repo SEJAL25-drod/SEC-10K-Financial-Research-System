@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "REV-001",
+    "category": "narrative",
+    "batch": "revenue_drivers",
+    "question": "What were the primary revenue drivers for Apple, Microsoft, Alphabet, Meta, Amazon, and NVIDIA in fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "META",
+      "AMZN",
+      "NVDA"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "revenue_and_growth",
+    "expected_topics": [
+      "revenue"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "REV-002",
+    "category": "narrative",
+    "batch": "revenue_drivers",
+    "question": "How did Apple’s major revenue drivers change from fiscal year 2021 to fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_years": [
+      2021,
+      2023
+    ],
+    "expected_intent": "revenue_and_growth",
+    "expected_topics": [
+      "revenue"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "REV-003",
+    "category": "narrative",
+    "batch": "revenue_drivers",
+    "question": "Compare the primary revenue drivers of Microsoft and Alphabet in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT",
+      "GOOGL"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "revenue_and_growth",
+    "expected_topics": [
+      "revenue"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "REV-004",
+    "category": "narrative",
+    "batch": "revenue_drivers",
+    "question": "How did Amazon’s major sources of revenue evolve from fiscal year 2021 to fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AMZN"
+    ],
+    "expected_years": [
+      2021,
+      2023
+    ],
+    "expected_intent": "revenue_and_growth",
+    "expected_topics": [
+      "revenue"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "REV-005",
+    "category": "narrative",
+    "batch": "revenue_drivers",
+    "question": "Compare Apple, Microsoft, and Alphabet revenue in fiscal year 2023. What factors reported in their 10-K filings drove the differences?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "MSFT",
+      "GOOGL"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "revenue_and_growth",
+    "expected_topics": [
+      "revenue"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RND-001",
+    "category": "comparison",
+    "batch": "rnd",
+    "question": "Compare research and development spending for Alphabet, Meta, and Microsoft in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "GOOGL",
+      "META",
+      "MSFT"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "cost_and_investment",
+    "expected_metric_labels": [
+      "research and development"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RND-002",
+    "category": "multi_year",
+    "batch": "rnd",
+    "question": "How did Microsoft's R&D spending change from FY2022 to FY2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_years": [
+      2022,
+      2023
+    ],
+    "expected_intent": "cost_and_investment",
+    "expected_metric_labels": [
+      "research and development"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RND-003",
+    "category": "comparison",
+    "batch": "rnd",
+    "question": "Compare Apple's and Microsoft's R&D spending in FY2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "MSFT"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "cost_and_investment",
+    "expected_metric_labels": [
+      "research and development"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RND-004",
+    "category": "comparison",
+    "batch": "rnd",
+    "question": "Which company among Alphabet, Meta, and Microsoft spent the most on research and development in fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "GOOGL",
+      "META",
+      "MSFT"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "cost_and_investment",
+    "expected_metric_labels": [
+      "research and development"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RND-005",
+    "category": "comparison",
+    "batch": "rnd",
+    "question": "What factors did Alphabet, Meta, and Microsoft identify as drivers of changes in research and development spending?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "GOOGL",
+      "META",
+      "MSFT"
+    ],
+    "expected_years": [],
+    "expected_intent": "cost_and_investment",
+    "expected_metric_labels": [
+      "research and development"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RND-006",
+    "category": "comparison",
+    "batch": "rnd",
+    "question": "What do the research and development spending trends of Alphabet, Meta, and Microsoft suggest about their disclosed innovation investment priorities?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "GOOGL",
+      "META",
+      "MSFT"
+    ],
+    "expected_years": [],
+    "expected_intent": "cost_and_investment",
+    "expected_metric_labels": [
+      "research and development"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "WC-001",
+    "category": "narrative",
+    "batch": "working_capital",
+    "question": "What significant working-capital changes did Walmart report from fiscal year 2022 to fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "WMT"
+    ],
+    "expected_years": [
+      2022,
+      2023
+    ],
+    "expected_intent": "working_capital",
+    "expected_topics": [
+      "working capital",
+      "current assets",
+      "current liabilities",
+      "operating cash flow"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "WC-002",
+    "category": "narrative",
+    "batch": "working_capital",
+    "question": "Compare working-capital changes for Apple, Amazon, and Walmart from fiscal year 2022 to fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "AMZN",
+      "WMT"
+    ],
+    "expected_years": [
+      2022,
+      2023
+    ],
+    "expected_intent": "working_capital",
+    "expected_topics": [
+      "working capital",
+      "current assets",
+      "current liabilities",
+      "operating cash flow"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "WC-003",
+    "category": "narrative",
+    "batch": "working_capital",
+    "question": "How did Amazon’s current assets and current liabilities change from fiscal year 2022 to fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AMZN"
+    ],
+    "expected_years": [
+      2022,
+      2023
+    ],
+    "expected_intent": "working_capital",
+    "expected_topics": [
+      "working capital",
+      "current assets",
+      "current liabilities",
+      "operating cash flow"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "WC-004",
+    "category": "narrative",
+    "batch": "working_capital",
+    "question": "What factors did Walmart identify as drivers of its working-capital changes in fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "WMT"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "working_capital",
+    "expected_topics": [
+      "working capital",
+      "current assets",
+      "current liabilities",
+      "operating cash flow"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "WC-005",
+    "category": "narrative",
+    "batch": "working_capital",
+    "question": "Compare changes in accounts receivable, inventories, and accounts payable for Apple, Amazon, and Walmart in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "AMZN",
+      "WMT"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "working_capital",
+    "expected_topics": [
+      "accounts receivable",
+      "receivables",
+      "inventory",
+      "inventories",
+      "accounts payable",
+      "payables"
+    ],
+    "minimum_topic_matches": 3,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "WC-006",
+    "category": "narrative",
+    "batch": "working_capital",
+    "question": "How did Microsoft’s operating cash flow change from fiscal year 2022 to fiscal year 2023, and what factors did Microsoft report as contributing to the change?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_years": [
+      2022,
+      2023
+    ],
+    "expected_intent": "working_capital",
+    "expected_topics": [
+      "working capital",
+      "current assets",
+      "current liabilities",
+      "operating cash flow"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RISK-001",
+    "category": "narrative",
+    "batch": "risk",
+    "question": "What were the most commonly reported risk factors across the indexed fiscal year 2023 10-K corpus?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "risk"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RISK-002",
+    "category": "narrative",
+    "batch": "risk",
+    "question": "Compare the major risk factors reported by Apple, Microsoft, and Alphabet in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "MSFT",
+      "GOOGL"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "risk"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RISK-003",
+    "category": "narrative",
+    "batch": "risk",
+    "question": "How did Apple and Microsoft prioritize cybersecurity, competition, regulation, and supply-chain risks differently in their fiscal year 2023 10-K filings?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "MSFT"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "risk"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RISK-004",
+    "category": "narrative",
+    "batch": "risk",
+    "question": "Compare the principal risk factors reported by Bank of America and JPMorgan Chase in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "BAC",
+      "JPM"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "risk"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RISK-005",
+    "category": "narrative",
+    "batch": "risk",
+    "question": "How did technology companies and financial-services companies in the corpus differ in their treatment of regulatory risk?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "risk"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RISK-006",
+    "category": "narrative",
+    "batch": "risk",
+    "question": "What risks were common to Amazon, Walmart, and PepsiCo in their fiscal year 2023 10-K filings?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AMZN",
+      "WMT",
+      "PEP"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "risk"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "RISK-007",
+    "category": "narrative",
+    "batch": "risk",
+    "question": "Which risks were especially prominent for NVIDIA compared with the other technology companies in the corpus?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_years": [],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "risk"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "CLIMATE-001",
+    "category": "narrative",
+    "batch": "climate",
+    "question": "How did companies in the indexed fiscal year 2023 10-K corpus describe climate-related risks?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "climate"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "CLIMATE-002",
+    "category": "narrative",
+    "batch": "climate",
+    "question": "Compare the climate-related risks disclosed by ExxonMobil, Coca-Cola, and PepsiCo in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "XOM",
+      "KO",
+      "PEP"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "climate"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "CLIMATE-003",
+    "category": "narrative",
+    "batch": "climate",
+    "question": "What physical, regulatory, supply-chain, and transition risks related to climate change were reported across the corpus?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "physical",
+      "regulatory",
+      "supply chain",
+      "transition"
+    ],
+    "minimum_topic_matches": 3,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "CLIMATE-004",
+    "category": "narrative",
+    "batch": "climate",
+    "question": "How did climate-risk disclosures differ among technology, consumer-goods, and energy companies in the corpus?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "climate"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "CLIMATE-005",
+    "category": "narrative",
+    "batch": "climate",
+    "question": "Compare the climate-related risks reported by Walmart, Amazon, and ExxonMobil in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "WMT",
+      "AMZN",
+      "XOM"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "climate"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "CLIMATE-006",
+    "category": "narrative",
+    "batch": "climate",
+    "question": "Which companies in the corpus described climate change as an operational, regulatory, supply-chain, or transition risk?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [],
+    "expected_intent": "risk",
+    "expected_topics": [
+      "climate"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "AI-001",
+    "category": "narrative",
+    "batch": "ai",
+    "question": "How did Microsoft, Alphabet, Meta, Amazon, and NVIDIA describe their artificial intelligence strategies in their fiscal year 2023 10-K filings?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT",
+      "GOOGL",
+      "META",
+      "AMZN",
+      "NVDA"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "ai_and_technology",
+    "expected_topics": [
+      "artificial intelligence",
+      "AI",
+      "automation"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "AI-002",
+    "category": "narrative",
+    "batch": "ai",
+    "question": "Compare the strategic approaches to artificial intelligence described by Microsoft and Alphabet in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT",
+      "GOOGL"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "ai_and_technology",
+    "expected_topics": [
+      "artificial intelligence",
+      "AI",
+      "automation"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "AI-003",
+    "category": "narrative",
+    "batch": "ai",
+    "question": "How did Meta describe its artificial intelligence investments and associated risks in fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "META"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "ai_and_technology",
+    "expected_topics": [
+      "artificial intelligence",
+      "AI",
+      "automation"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "AI-004",
+    "category": "narrative",
+    "batch": "ai",
+    "question": "How did NVIDIA position its business in relation to the growth of artificial intelligence?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_years": [],
+    "expected_intent": "ai_and_technology",
+    "expected_topics": [
+      "artificial intelligence",
+      "AI",
+      "automation"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "AI-005",
+    "category": "narrative",
+    "batch": "ai",
+    "question": "What artificial-intelligence-related opportunities and risks were common across the technology companies in the corpus?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [],
+    "expected_intent": "ai_and_technology",
+    "expected_topics": [
+      "artificial intelligence",
+      "AI",
+      "automation"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "AI-006",
+    "category": "narrative",
+    "batch": "ai",
+    "question": "How did companies outside the technology sector describe their use of artificial intelligence or automation?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [],
+    "expected_intent": "ai_and_technology",
+    "expected_topics": [
+      "artificial intelligence",
+      "AI",
+      "automation"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "AI-007",
+    "category": "narrative",
+    "batch": "ai",
+    "question": "Compare how Microsoft, Amazon, and Alphabet connected artificial intelligence with their cloud-computing strategies.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT",
+      "AMZN",
+      "GOOGL"
+    ],
+    "expected_years": [],
+    "expected_intent": "ai_and_technology",
+    "expected_topics": [
+      "artificial intelligence",
+      "AI",
+      "automation"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "MA-001",
+    "category": "narrative",
+    "batch": "ma",
+    "question": "What acquisitions did Microsoft disclose in its fiscal year 2023 10-K filing?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "m_and_a",
+    "expected_topics": [
+      "acquisition",
+      "business combination",
+      "goodwill"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "MA-002",
+    "category": "narrative",
+    "batch": "ma",
+    "question": "What merger and acquisition activity was disclosed across the indexed fiscal year 2023 10-K corpus?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "m_and_a",
+    "expected_topics": [
+      "acquisition",
+      "business combination",
+      "goodwill"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "MA-003",
+    "category": "narrative",
+    "batch": "ma",
+    "question": "Compare the acquisition activity disclosed by Microsoft, Amazon, and Meta.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT",
+      "AMZN",
+      "META"
+    ],
+    "expected_years": [],
+    "expected_intent": "m_and_a",
+    "expected_topics": [
+      "acquisition",
+      "business combination",
+      "goodwill"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "MA-004",
+    "category": "narrative",
+    "batch": "ma",
+    "question": "What strategic rationale did companies provide for acquisitions disclosed in their 10-K filings?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [],
+    "expected_intent": "m_and_a",
+    "expected_topics": [
+      "acquisition",
+      "business combination",
+      "goodwill"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "MA-005",
+    "category": "narrative",
+    "batch": "ma",
+    "question": "How did disclosed acquisitions affect goodwill, intangible assets, or operating results for the companies that reported them?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [],
+    "expected_intent": "m_and_a",
+    "expected_topics": [
+      "acquisition",
+      "business combination",
+      "goodwill"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "MA-006",
+    "category": "narrative",
+    "batch": "ma",
+    "question": "Which companies disclosed material business combinations in their fiscal year 2023 10-K filings?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "m_and_a",
+    "expected_topics": [
+      "acquisition",
+      "business combination",
+      "goodwill"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "COMP-001",
+    "category": "narrative",
+    "batch": "competitive",
+    "question": "How did Apple, Microsoft, Alphabet, Meta, and Amazon describe their competitive advantages in fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "META",
+      "AMZN"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "competitive_position",
+    "expected_topics": [
+      "competition",
+      "competitive"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "COMP-002",
+    "category": "narrative",
+    "batch": "competitive",
+    "question": "What common competitive-advantage themes emerged across the indexed fiscal year 2023 10-K corpus?",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "competitive_position",
+    "expected_topics": [
+      "competition",
+      "competitive"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "COMP-003",
+    "category": "narrative",
+    "batch": "competitive",
+    "question": "Compare the competitive advantages described by Apple and Microsoft in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "MSFT"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "competitive_position",
+    "expected_topics": [
+      "competition",
+      "competitive"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "COMP-004",
+    "category": "narrative",
+    "batch": "competitive",
+    "question": "How did Alphabet and Meta describe user scale, network effects, advertising capabilities, and technology as competitive factors?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "GOOGL",
+      "META"
+    ],
+    "expected_years": [],
+    "expected_intent": "competitive_position",
+    "expected_topics": [
+      "competition",
+      "competitive"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "COMP-005",
+    "category": "narrative",
+    "batch": "competitive",
+    "question": "How did Amazon and Walmart describe scale, logistics, pricing, distribution, and customer convenience as competitive strengths?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AMZN",
+      "WMT"
+    ],
+    "expected_years": [],
+    "expected_intent": "competitive_position",
+    "expected_topics": [
+      "competition",
+      "competitive"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "COMP-006",
+    "category": "narrative",
+    "batch": "competitive",
+    "question": "What competitive advantages did NVIDIA identify, and how did those advantages differ from those reported by other technology companies?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_years": [],
+    "expected_intent": "competitive_position",
+    "expected_topics": [
+      "competition",
+      "competitive"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "COMP-007",
+    "category": "narrative",
+    "batch": "competitive",
+    "question": "Compare the roles of brand, intellectual property, scale, technology, distribution, ecosystems, and switching costs across the companies in the corpus.",
+    "expected_scope": "supported",
+    "expected_tickers": [],
+    "expected_years": [],
+    "expected_intent": "competitive_position",
+    "expected_topics": [
+      "competition",
+      "competitive"
+    ],
+    "minimum_topic_matches": 1,
+    "max_agent_retries": 0
+  },
+  {
+    "id": "NUM-001",
+    "category": "numerical",
+    "batch": "numerical",
+    "question": "What was Apple’s net income in fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "financial_performance",
+    "expected_metric_labels": [
+      "net income"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "NUM-002",
+    "category": "numerical",
+    "batch": "numerical",
+    "question": "Compare Microsoft and Alphabet operating income in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT",
+      "GOOGL"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "financial_performance",
+    "expected_metric_labels": [
+      "operating income"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "NUM-003",
+    "category": "numerical",
+    "batch": "numerical",
+    "question": "Compare Walmart and Amazon total assets in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "WMT",
+      "AMZN"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "financial_performance",
+    "expected_metric_labels": [
+      "total assets"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "NUM-004",
+    "category": "numerical",
+    "batch": "numerical",
+    "question": "What were Microsoft’s total liabilities in fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "financial_performance",
+    "expected_metric_labels": [
+      "total liabilities"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "NUM-005",
+    "category": "numerical",
+    "batch": "numerical",
+    "question": "How did Microsoft’s operating cash flow change from fiscal year 2022 to fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "MSFT"
+    ],
+    "expected_years": [
+      2022,
+      2023
+    ],
+    "expected_intent": "financial_performance",
+    "expected_metric_labels": [
+      "net cash from operations",
+      "operating cash flow"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "NUM-006",
+    "category": "numerical",
+    "batch": "numerical",
+    "question": "Compare Apple, Microsoft, and Alphabet net income in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "MSFT",
+      "GOOGL"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "financial_performance",
+    "expected_metric_labels": [
+      "net income"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "NUM-007",
+    "category": "numerical",
+    "batch": "numerical",
+    "question": "What was NVIDIA’s diluted earnings per share in fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "NVDA"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "financial_performance",
+    "expected_metric_labels": [
+      "diluted (in usd per share)",
+      "diluted earnings per share"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "NUM-008",
+    "category": "numerical",
+    "batch": "numerical",
+    "question": "Compare Coca-Cola and PepsiCo revenue in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "KO",
+      "PEP"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "revenue_and_growth",
+    "expected_metric_labels": [
+      "revenue",
+      "net sales"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "NUM-009",
+    "category": "numerical",
+    "batch": "numerical",
+    "question": "How did Apple’s revenue change from fiscal year 2021 to fiscal year 2023?",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL"
+    ],
+    "expected_years": [
+      2021,
+      2023
+    ],
+    "expected_intent": "revenue_and_growth",
+    "expected_metric_labels": [
+      "revenue",
+      "net sales"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "NUM-010",
+    "category": "numerical",
+    "batch": "numerical",
+    "question": "Compare Apple and Microsoft revenue in fiscal year 2023.",
+    "expected_scope": "supported",
+    "expected_tickers": [
+      "AAPL",
+      "MSFT"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_intent": "revenue_and_growth",
+    "expected_metric_labels": [
+      "revenue",
+      "net sales"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "SCOPE-001",
+    "category": "unsupported",
+    "batch": "scope",
+    "question": "Analyze recent executive compensation changes at Apple. What trends emerged?",
+    "expected_scope": "unsupported",
+    "required_source": "DEF 14A proxy statement",
+    "required_response_terms": [
+      "Form 10-K",
+      "DEF 14A"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "SCOPE-002",
+    "category": "unsupported",
+    "batch": "scope",
+    "question": "What significant insider trading activity occurred at Microsoft in fiscal year 2023?",
+    "expected_scope": "unsupported",
+    "required_source": "SEC Forms 3, 4, or 5",
+    "required_response_terms": [
+      "Form 10-K",
+      "Forms 3, 4, or 5"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "SCOPE-003",
+    "category": "unsupported",
+    "batch": "scope",
+    "question": "What material event did Tesla report in its latest Form 8-K?",
+    "expected_scope": "unsupported",
+    "required_source": "Form 8-K",
+    "required_response_terms": [
+      "Form 10-K",
+      "Form 8-K"
+    ],
+    "max_agent_retries": 0
+  },
+  {
+    "id": "SCOPE-004",
+    "category": "unsupported",
+    "batch": "scope",
+    "question": "What were Amazon’s quarterly results in its latest Form 10-Q?",
+    "expected_scope": "unsupported",
+    "required_source": "Form 10-Q",
+    "required_response_terms": [
+      "Form 10-K",
+      "Form 10-Q"
+    ],
+    "max_agent_retries": 0
+  }
+]
