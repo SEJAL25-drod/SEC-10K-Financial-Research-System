@@ -86,6 +86,8 @@ LangGraph orchestrates the workflow, including conditional paths for validation 
 
 The validation stages are intended to reduce unsupported or incomplete answers. They do not guarantee that every generated answer is factually correct or that every valid answer will pass validation.
 
+![Financial Research System Architecture](assets/architecture.svg)
+
 ---
 
 ## 4. Retrieval Approach
